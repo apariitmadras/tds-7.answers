@@ -1,0 +1,11 @@
+1. 
+
+2. https://raw.githubusercontent.com/apariitmadras/tds-7.2/main/slides.md
+
+3. https://raw.githubusercontent.com/apariitmadras/tds-7.3/refs/heads/main/analysis.py
+
+7. https://raw.githubusercontent.com/apariitmadras/tds-7.7/refs/heads/main/employee_report_v2.html
+
+8. https://github.com/apariitmadras/tds-7.8b/pull/1
+
+9.
